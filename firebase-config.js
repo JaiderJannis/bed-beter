@@ -1,6 +1,6 @@
 // Plak hier de gegevens van je eigen Firebase-project.
 // Je vindt ze in Firebase bij Projectinstellingen > Algemeen > Je apps.
-const firebaseConfig = {
+window.FIREBASE_CONFIG = {
   apiKey: "AIzaSyCJikgpx5_yfpca_e5utNna98oUwJ_Htq0",
   authDomain: "bed-en-beter.firebaseapp.com",
   projectId: "bed-en-beter",
