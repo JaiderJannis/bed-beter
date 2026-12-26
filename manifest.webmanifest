@@ -1,0 +1,14 @@
+{
+  "name": "Bed & Beter",
+  "short_name": "Bed & Beter",
+  "description": "Bouw je eigen ziekenhuis in 3D",
+  "lang": "nl",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#e9d9ba",
+  "theme_color": "#e9d9ba",
+  "icons": [
+    { "src": "icoon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icoon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
